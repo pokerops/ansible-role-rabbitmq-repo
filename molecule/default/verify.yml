@@ -10,4 +10,5 @@
       ansible.builtin.shell:
         cmd: set -o pipefail && apt-cache search {{ _package }} | awk '{print $1}' | grep "^{{ _package }}$"
         executable: /bin/bash
+      changed_when: false
       when: ansible_os_family | lower == 'debian'
