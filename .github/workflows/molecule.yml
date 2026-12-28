@@ -16,6 +16,8 @@ jobs:
         scenario:
           - name: default
         image:
+          - name: ubuntu2604
+            command: /lib/systemd/systemd
           - name: ubuntu2404
             command: /lib/systemd/systemd
           - name: ubuntu2204
